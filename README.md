@@ -15,7 +15,7 @@ WHAT YOU NEED
 -------------
 - A webcam
 - Python 3.9, 3.10, 3.11 or 3.12
-  (3.13 and newer will NOT work, because MediaPipe doesn't support them yet)
+  (3.13 and newer will NOT work, because MediaPipe doesn't support them at the time of making this)
 
 Check your version:
     Mac:      python3 --version
